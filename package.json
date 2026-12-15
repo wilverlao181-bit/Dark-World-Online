@@ -1,0 +1,8 @@
+{
+  "name": "dark-world-online",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pixel-art MMORPG starter with real-time WebSocket multiplayer",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
